@@ -1,1 +1,39 @@
-{"guncellendi": null, "son_teslim": "2026-12-22T23:59:59+03:00", "not": "Lig 7 Aralık'ta başlar.", "takimlar": []}
+{
+ "guncellendi": "2026-12-03T12:51:32.348812+03:00",
+ "son_teslim": "2026-12-22T23:59:59+03:00",
+ "not": "Puan, gizli testlerin sabit %30'luk bir alt kümesinden hesaplanır.",
+ "takimlar": [
+  {
+   "rumuz": "Deneme Takımı",
+   "puan": 100.0,
+   "seviye": {
+    "1": [
+     7,
+     7
+    ],
+    "2": [
+     6,
+     6
+    ],
+    "3": [
+     10,
+     10
+    ],
+    "4": [
+     6,
+     6
+    ],
+    "5": [
+     6,
+     6
+    ],
+    "6": [
+     2,
+     2
+    ]
+   },
+   "degerlendirme": 1,
+   "son": "2026-12-03T12:51:31.225125+03:00"
+  }
+ ]
+}
