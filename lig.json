@@ -1,8 +1,40 @@
 {
- "guncellendi": "2026-12-06T00:13:15.812141+03:00",
+ "guncellendi": "2026-12-10T20:17:31.512578+03:00",
  "son_teslim": "2026-12-22T23:59:59+03:00",
  "not": "Puan, gizli testlerin sabit %30'luk bir alt kümesinden hesaplanır.",
  "takimlar": [
+  {
+   "rumuz": "Programlamacılar",
+   "puan": 9.05,
+   "seviye": {
+    "1": [
+     2,
+     7
+    ],
+    "2": [
+     1,
+     6
+    ],
+    "3": [
+     0,
+     10
+    ],
+    "4": [
+     0,
+     6
+    ],
+    "5": [
+     0,
+     6
+    ],
+    "6": [
+     0,
+     2
+    ]
+   },
+   "degerlendirme": 2,
+   "son": "2026-12-10T20:17:29.516059+03:00"
+  },
   {
    "rumuz": "NULL",
    "puan": 0.0,
@@ -98,38 +130,6 @@
    },
    "degerlendirme": 1,
    "son": "2026-12-04T00:18:00.612246+03:00"
-  },
-  {
-   "rumuz": "Programlamacılar",
-   "puan": 0.0,
-   "seviye": {
-    "1": [
-     0,
-     7
-    ],
-    "2": [
-     0,
-     6
-    ],
-    "3": [
-     0,
-     10
-    ],
-    "4": [
-     0,
-     6
-    ],
-    "5": [
-     0,
-     6
-    ],
-    "6": [
-     0,
-     2
-    ]
-   },
-   "degerlendirme": 1,
-   "son": "2026-12-04T00:18:01.382301+03:00"
   },
   {
    "rumuz": "NaN Problem",
