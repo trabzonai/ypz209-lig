@@ -1,14 +1,14 @@
 {
- "guncellendi": "2026-12-11T12:20:10.800588+03:00",
+ "guncellendi": "2026-12-11T14:17:21.747881+03:00",
  "son_teslim": "2026-12-22T23:59:59+03:00",
  "not": "Puan, gizli testlerin sabit %30'luk bir alt kümesinden hesaplanır.",
  "takimlar": [
   {
    "rumuz": "NightBlue",
-   "puan": 21.43,
+   "puan": 24.29,
    "seviye": {
     "1": [
-     4,
+     5,
      7
     ],
     "2": [
@@ -32,8 +32,8 @@
      2
     ]
    },
-   "degerlendirme": 4,
-   "son": "2026-12-11T12:20:09.160616+03:00"
+   "degerlendirme": 5,
+   "son": "2026-12-11T14:17:20.078039+03:00"
   },
   {
    "rumuz": "Programlamacılar",
