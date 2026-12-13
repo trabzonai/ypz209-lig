@@ -1,11 +1,11 @@
 {
- "guncellendi": "2026-12-13T17:16:46.392588+03:00",
+ "guncellendi": "2026-12-13T18:16:06.073595+03:00",
  "son_teslim": "2026-12-22T23:59:59+03:00",
  "not": "Puan, gizli testlerin sabit %30'luk bir alt kümesinden hesaplanır.",
  "takimlar": [
   {
    "rumuz": "NightBlue",
-   "puan": 51.67,
+   "puan": 54.17,
    "seviye": {
     "1": [
      7,
@@ -16,7 +16,7 @@
      6
     ],
     "3": [
-     0,
+     1,
      10
     ],
     "4": [
@@ -32,12 +32,12 @@
      2
     ]
    },
-   "degerlendirme": 10,
-   "son": "2026-12-13T15:23:04.814585+03:00"
+   "degerlendirme": 11,
+   "son": "2026-12-13T18:16:03.828890+03:00"
   },
   {
    "rumuz": "Programlamacılar",
-   "puan": 27.62,
+   "puan": 37.62,
    "seviye": {
     "1": [
      5,
@@ -52,7 +52,7 @@
      10
     ],
     "4": [
-     0,
+     3,
      6
     ],
     "5": [
@@ -64,8 +64,8 @@
      2
     ]
    },
-   "degerlendirme": 12,
-   "son": "2026-12-13T16:16:11.700377+03:00"
+   "degerlendirme": 13,
+   "son": "2026-12-13T18:16:04.572663+03:00"
   },
   {
    "rumuz": "Aİ SOCİEDAD",
@@ -128,8 +128,8 @@
      2
     ]
    },
-   "degerlendirme": 6,
-   "son": "2026-12-13T14:15:37.228400+03:00"
+   "degerlendirme": 7,
+   "son": "2026-12-13T18:16:04.209743+03:00"
   },
   {
    "rumuz": "NULL",
