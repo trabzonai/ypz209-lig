@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-13T15:23:07.315669+03:00",
+ "guncellendi": "2026-12-13T16:16:13.398366+03:00",
  "son_teslim": "2026-12-22T23:59:59+03:00",
  "not": "Puan, gizli testlerin sabit %30'luk bir alt kümesinden hesaplanır.",
  "takimlar": [
@@ -64,15 +64,15 @@
      2
     ]
    },
-   "degerlendirme": 11,
-   "son": "2026-12-13T15:23:05.668265+03:00"
+   "degerlendirme": 12,
+   "son": "2026-12-13T16:16:11.700377+03:00"
   },
   {
    "rumuz": "Aİ SOCİEDAD",
-   "puan": 18.1,
+   "puan": 20.95,
    "seviye": {
     "1": [
-     4,
+     5,
      7
     ],
     "2": [
@@ -96,8 +96,8 @@
      2
     ]
    },
-   "degerlendirme": 5,
-   "son": "2026-12-13T15:23:05.263899+03:00"
+   "degerlendirme": 6,
+   "son": "2026-12-13T16:16:11.169921+03:00"
   },
   {
    "rumuz": "Ctrl+5",
