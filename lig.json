@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-15T21:22:13.664450+03:00",
+ "guncellendi": "2026-12-15T22:15:03.509953+03:00",
  "son_teslim": "2026-12-22T23:59:59+03:00",
  "not": "Puan, gizli testlerin sabit %30'luk bir alt kümesinden hesaplanır.",
  "takimlar": [
@@ -37,7 +37,7 @@
   },
   {
    "rumuz": "Programlamacılar",
-   "puan": 65.0,
+   "puan": 66.67,
    "seviye": {
     "1": [
      7,
@@ -56,7 +56,7 @@
      6
     ],
     "5": [
-     0,
+     1,
      6
     ],
     "6": [
@@ -64,8 +64,8 @@
      2
     ]
    },
-   "degerlendirme": 21,
-   "son": "2026-12-15T20:16:02.728209+03:00"
+   "degerlendirme": 22,
+   "son": "2026-12-15T22:15:01.888849+03:00"
   },
   {
    "rumuz": "Aİ SOCİEDAD",
