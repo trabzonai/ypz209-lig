@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-16T13:14:17.473279+03:00",
+ "guncellendi": "2026-12-16T14:14:40.249175+03:00",
  "son_teslim": "2026-12-22T23:59:59+03:00",
  "not": "Puan, gizli testlerin sabit %30'luk bir alt kümesinden hesaplanır.",
  "takimlar": [
@@ -165,7 +165,7 @@
   },
   {
    "rumuz": "NULL",
-   "puan": 40.0,
+   "puan": 50.0,
    "seviye": {
     "1": [
      7,
@@ -176,7 +176,7 @@
      6
     ],
     "3": [
-     0,
+     4,
      10
     ],
     "4": [
@@ -192,8 +192,8 @@
      2
     ]
    },
-   "degerlendirme": 12,
-   "son": "2026-12-16T13:14:14.754556+03:00"
+   "degerlendirme": 13,
+   "son": "2026-12-16T14:14:38.682926+03:00"
   },
   {
    "rumuz": "Atlas",
