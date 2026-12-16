@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-16T20:12:24.283869+03:00",
+ "guncellendi": "2026-12-16T21:15:50.261112+03:00",
  "son_teslim": "2026-12-22T23:59:59+03:00",
  "not": "Puan, gizli testlerin sabit %30'luk bir alt kümesinden hesaplanır.",
  "takimlar": [
@@ -64,8 +64,8 @@
      2
     ]
    },
-   "degerlendirme": 24,
-   "son": "2026-12-16T20:12:22.473409+03:00"
+   "degerlendirme": 25,
+   "son": "2026-12-16T21:15:48.594861+03:00"
   },
   {
    "rumuz": "NaN Problem",
