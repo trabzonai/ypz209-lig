@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-18T14:13:14.733863+03:00",
+ "guncellendi": "2026-12-18T15:18:30.494241+03:00",
  "son_teslim": "2026-12-22T23:59:59+03:00",
  "not": "Puan, gizli testlerin sabit %30'luk bir alt kümesinden hesaplanır.",
  "takimlar": [
@@ -256,7 +256,7 @@
      2
     ]
    },
-   "degerlendirme": 5,
+   "degerlendirme": 6,
    "son": "2026-12-18T00:13:04.838004+03:00"
   },
   {
